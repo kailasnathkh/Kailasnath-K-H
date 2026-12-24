@@ -12,7 +12,7 @@ Python: Basic knowledge
 
 Other Skills: Data Validation, Analytical Thinking, Business Reporting
 
-📊 Portfolio Projects
+Portfolio Projects
 
 Project 01 – Superstore Sales Analysis
 
@@ -46,10 +46,10 @@ Power BI interactive dashboard
 
 Business recommendations and final project documentation
 
-🎯 Career Objective
+Career Objective
 
 To develop as a Data Analyst by applying analytical thinking, technical skills, and business knowledge to real-world business problems.
 
-📫 Connect With Me
+Connect With Me
 
 LinkedIn: https://www.linkedin.com/in/kailasnathkh
